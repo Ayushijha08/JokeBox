@@ -1,0 +1,141 @@
+.homepage-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  background: linear-gradient(135deg, #e0c0cf, #c0566e);
+  position: relative;
+  overflow: hidden;
+
+  
+  animation: fadeSlideIn 1s ease-in-out;
+}
+
+
+
+.homepage-container h1 {
+  font-size: 2.8rem;
+  color: #333;
+  margin-bottom: 15px;
+  animation: bounceIn 1.2s ease;
+}
+
+.homepage-container p {
+  max-width: 600px;
+  font-size: 1.1rem;
+  color: #262121;
+  line-height: 1.6;
+  margin-bottom: 30px;
+  animation: fadeIn 1.5s ease;
+}
+
+.button-container {
+  display: flex;
+  gap: 20px;
+}
+
+.btn {
+  padding: 12px 30px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  background-color: #a73764;
+  color: white;
+  transition: all 0.3s ease;
+  animation: popUp 1.4s ease;
+}
+
+.btn:hover {
+  background-color: #e44f74;
+  transform: translateY(-2px);
+  animation: wiggle 0.4s ease-in-out;
+}
+
+
+
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes bounceIn {
+  0% {
+    transform: scale(0.3);
+    opacity: 0;
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  70% {
+    transform: scale(0.95);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes popUp {
+  0% {
+    transform: scale(0.6);
+    opacity: 0;
+  }
+  80% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes wiggle {
+  0% { transform: rotate(0deg); }
+  25% { transform: rotate(-2deg); }
+  50% { transform: rotate(2deg); }
+  75% { transform: rotate(-2deg); }
+  100% { transform: rotate(0deg); }
+}
+
+@keyframes float {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-30px);
+  }
+}
+
+
+@media (max-width: 600px) {
+  .homepage-container h1 {
+    font-size: 2.2rem;
+  }
+
+  .homepage-container p {
+    font-size: 1rem;
+  }
+
+  .button-container {
+    flex-direction: column;
+  }
+}
